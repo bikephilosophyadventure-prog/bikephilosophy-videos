@@ -36,7 +36,7 @@ F_VIDEOS = RAIZ / "docs" / "videos.json"
 F_TRANS = RAIZ / "docs" / "transcripciones.json"
 F_WP = RAIZ / "data" / "wordpress.json"
 
-MIN_PALABRAS = 300        # transcripción mínima para publicar la página
+MIN_PALABRAS = 200        # transcripción mínima para publicar la página (vídeos de ruta con mucha música)
 MAX_POR_EJECUCION = 40    # páginas nuevas o actualizadas por pasada
 SLUG_MADRE = "videos"
 VERSION_PLANTILLA = "1"   # súbelo si cambias el diseño, para regenerar todas las páginas
